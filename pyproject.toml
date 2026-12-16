@@ -1,0 +1,16 @@
+[project]
+name = "ivp-lab"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "opencv-python-headless>=5.1.0.95",
+]
+
+[dependency-groups]
+dev = [
+    "nbconvert>=7.18.0",
+]
